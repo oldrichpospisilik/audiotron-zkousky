@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "0.1.33",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.33.apk",
-  "sha256": "8a272e3d683682f6073144ecfb539b2264ac5f0f80374dbb8c45f80c2350694e",
-  "size": 2396795,
-  "notes": "- Menu profilu: vzhled Den/Noc, O ukázce, diagnostika a verze",
-  "commit": "4eb39608d8a26fe4bf925cc4b5123b95002ca737"
+  "versionCode": 37,
+  "versionName": "0.1.37",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.37.apk",
+  "sha256": "939d5f33ef19902f9216ae4d41fdcb5529036303a847bc0199cf359d6a23326d",
+  "size": 2836046,
+  "notes": "- Aplikace: přihlášení odkazem z e-mailu a kódem\n- Server: přihlášení odkazem z e-mailu a kódem\n- Provoz: jeden obraz pro web i worker podle AUDIOTRON_ROLE\n- Dokumentace: doména audiotron.app je koupená",
+  "commit": "cd9ab5b2b3da46cef1a43e450a4ca639a8438432"
 }
