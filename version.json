@@ -1,0 +1,9 @@
+{
+  "versionCode": 24,
+  "versionName": "0.1.24",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.24.apk",
+  "sha256": "bece7ba4358d1992c81b2d3fce1f0e306102c41eb3f7a50dd6a34f67987228c8",
+  "size": 1419476,
+  "notes": "- Aplikace: samoaktualizace zkušebních verzí\n- Aplikace: základ pro Android s ukázkovou rodinou\n- Knihotron: API rodiny, knihovny a pozic: android/README.md, android/app/build.gradle.kts, android/app/proguard-rules.pro, android/app/src/main/AndroidManifest.xml, android/app/src/main/java/app/audiotron/AppRoot.kt (+45)\n- Web: stažení zkušební aplikace pro Android\n- Web: živá ukázka přehrávače na úvodu",
+  "commit": "0cafc454634211462535468830f14662fba2200f"
+}
