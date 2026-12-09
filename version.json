@@ -1,9 +1,9 @@
 {
-  "versionCode": 49,
-  "versionName": "0.1.49",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.49.apk",
-  "sha256": "8d1f6609780071830228741d9e7d113125afdc4b4d646e98cf3450d001afaac4",
+  "versionCode": 57,
+  "versionName": "0.1.57",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.57.apk",
+  "sha256": "017d272ef0fbe07213f72828cb869d2a35f4c36f8d28f18a993117e16df7af02",
   "size": 2934418,
-  "notes": "- Dokumentace: rozhodnutí o knihovně z 9. 12.\n- Aplikace: knihovna s hledáním, řazením, štítky a žánrem, Pohádky zvlášť\n- Aplikace: ručně Dohráno a Neposlouchaná s Vrátit, přesun mezi Knihy a Pohádky\n- Pls rad bych zmenil razeni knih, pridal f…: android/core/src/main/kotlin/app/audiotron/core/library/CzechText.kt, android/core/src/main/kotlin/app/audiotron/core/library/Shelf.kt, android/core/src/test/kotlin/app/audiotron/core/library/CzechTextTest.kt, android/core/src/test/kotlin/app/audiotron/core/library/ShelfTest.kt\n- Server: ruční zařazení knihy mezi Knihy a Pohádky\n- Návrh: řazení, hledání a filtry knihovny, Dohráno/Neposlouchaná, pohádky zvlášť\n- Aplikace: průvodce Založit rodinu a přepínání rodin\n- Server: připojení pCloudu přes OAuth a výběr složky",
-  "commit": "dbe1c5e59ee9bd2b09738b5a6e05e7377f662f69"
+  "notes": "- Dokumentace: načítání nových knih nasazené na audiotron.app\n- Dokumentace: nové obálky pohádek nahrané a přegenerované na audiotron.app\n- Aplikace: správce načte nové knihy z pCloudu z menu profilu\n- Návrh: štítek Dohráno, proč se ztrácí a čtyři varianty\n- Dokumentace: vyměněná obálka na audiotron.app, token pCloudu jen ke čtení\n- Server: obálka vyměněná pod stejným jménem dostane nové náhledy\n- Dokumentace: připojení pCloudu nasazené na audiotron.app\n- Dokumentace: knihovna nasazená na audiotron.app, zkouška 0.1.49",
+  "commit": "94c5842168e21b9b29cb2eceaf6b6c0b35d9d832"
 }
