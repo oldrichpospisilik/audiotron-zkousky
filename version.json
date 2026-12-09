@@ -1,9 +1,9 @@
 {
-  "versionCode": 83,
-  "versionName": "0.1.83",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.83.apk",
-  "sha256": "e533480098ff97d2d4c33455fb82add7621ef9535485878043669b2e0a5f3cfe",
-  "size": 3693565,
-  "notes": "- Aplikace: přihlášení přes Google\n- Aplikace: doporučení – Pro vás, Doporučit, Doporučili jste, číslo a pruh\n- Server: přihlášení přes Google",
-  "commit": "67515fc08c273a80119e6003f4f14b715f1f54e9"
+  "versionCode": 89,
+  "versionName": "0.1.89",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.89.apk",
+  "sha256": "349e9bec21f6214805fe4a09fc1c567c242e2aa8b4b3d9fbec4fb1d573e75f6b",
+  "size": 3726409,
+  "notes": "- Návrh: záložka Rodina kolem poslechu a doporučení\n- Dokumentace: Rodina, doporučení a pozvánky\n- Aplikace: pozvánky – Pozvat, QR kód, přijetí, Mám pozvánku a změna jména\n- Dokumentace: zkušební verze 0.1.83\n- Web: stránka pozvánky /p/<kód>\n- Server: pozvánky do rodiny a změna jména",
+  "commit": "d5045c95297e6a426c2ffb110136dd9639c30dd8"
 }
