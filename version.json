@@ -1,9 +1,9 @@
 {
-  "versionCode": 57,
-  "versionName": "0.1.57",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.57.apk",
-  "sha256": "017d272ef0fbe07213f72828cb869d2a35f4c36f8d28f18a993117e16df7af02",
-  "size": 2934418,
-  "notes": "- Dokumentace: načítání nových knih nasazené na audiotron.app\n- Dokumentace: nové obálky pohádek nahrané a přegenerované na audiotron.app\n- Aplikace: správce načte nové knihy z pCloudu z menu profilu\n- Návrh: štítek Dohráno, proč se ztrácí a čtyři varianty\n- Dokumentace: vyměněná obálka na audiotron.app, token pCloudu jen ke čtení\n- Server: obálka vyměněná pod stejným jménem dostane nové náhledy\n- Dokumentace: připojení pCloudu nasazené na audiotron.app\n- Dokumentace: knihovna nasazená na audiotron.app, zkouška 0.1.49",
-  "commit": "94c5842168e21b9b29cb2eceaf6b6c0b35d9d832"
+  "versionCode": 60,
+  "versionName": "0.1.60",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.60.apk",
+  "sha256": "8aadc6d6c684d0a24f242b84d786dc88f35c6e9f58ca4097ffbe0c9b8b850d2d",
+  "size": 2950802,
+  "notes": "- Aplikace: další díl série, knihy autora, Čeští autoři, schovávání a obálky na výšku\n- Server: série z názvů, rodinné žánry a schovávání knih\n- Dokumentace: načítání nových knih ve zkušební verzi 0.1.57",
+  "commit": "6156bb69a58a512bfa3784cecce029b8a725829c"
 }
