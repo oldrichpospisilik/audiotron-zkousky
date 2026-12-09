@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "0.1.37",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.37.apk",
-  "sha256": "939d5f33ef19902f9216ae4d41fdcb5529036303a847bc0199cf359d6a23326d",
-  "size": 2836046,
-  "notes": "- Aplikace: přihlášení odkazem z e-mailu a kódem\n- Server: přihlášení odkazem z e-mailu a kódem\n- Provoz: jeden obraz pro web i worker podle AUDIOTRON_ROLE\n- Dokumentace: doména audiotron.app je koupená",
-  "commit": "cd9ab5b2b3da46cef1a43e450a4ca639a8438432"
+  "versionCode": 41,
+  "versionName": "0.1.41",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.41.apk",
+  "sha256": "7b68b9b120263a54c46542952380a5681c6b67be162a2dc89e32095c8a999d5e",
+  "size": 2852430,
+  "notes": "- Aplikace: knihovna rodiny ze serveru\n- Server: pořadí části v pozici (chapter_index)\n- Dokumentace: Oldřich v Audiotronu pod gmailem, převod to musí vědět\n- Dokumentace: převod z Knihotronu na produkci uložený",
+  "commit": "b356f080572e43d0058b544694bf81eba5bd03d6"
 }
