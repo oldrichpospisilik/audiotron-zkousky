@@ -1,9 +1,9 @@
 {
-  "versionCode": 80,
-  "versionName": "0.1.80",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.80.apk",
-  "sha256": "5ed57a96d31350f9c3891bb0f3536752e8cdf4aaa218e308c84af6e8369ce2fe",
-  "size": 3125066,
-  "notes": "- Dokumentace: smazání účtu v aplikaci\n- Aplikace: smazání účtu a zásady soukromí v menu profilu\n- Server: doporučení knih v rodině\n- Aplikace: záložka Rodina a Lidé a správa\n- Dokumentace: smazání účtu, právní stránky a co probrat s advokátem\n- Server a web: smazání účtu, zásady soukromí, podmínky a nahlášení obsahu\n- Dokumentace: Stažené ve zkušební verzi 0.1.73",
-  "commit": "ad9b4f20fded84c5d207ae7a42dd266217f387b0"
+  "versionCode": 83,
+  "versionName": "0.1.83",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.83.apk",
+  "sha256": "e533480098ff97d2d4c33455fb82add7621ef9535485878043669b2e0a5f3cfe",
+  "size": 3693565,
+  "notes": "- Aplikace: přihlášení přes Google\n- Aplikace: doporučení – Pro vás, Doporučit, Doporučili jste, číslo a pruh\n- Server: přihlášení přes Google",
+  "commit": "67515fc08c273a80119e6003f4f14b715f1f54e9"
 }
