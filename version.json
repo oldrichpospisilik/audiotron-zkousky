@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "0.1.64",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.64.apk",
-  "sha256": "402e4980d56f118ec21eda8a8c2cb929667b9452ca89b17522d6e5a657d0bc11",
-  "size": 2950802,
-  "notes": "- Dokumentace: větší obálky 98 knih na audiotron.app\n- Návrh: štítek Dohráno rozhodnut, pruh přes spodek obálky (B)\n- Aplikace: štítek Dohráno jako plný pruh přes spodek obálky\n- Dokumentace: série, rodinné žánry, schovávání a knihy autora ve zkušební verzi 0.1.60",
-  "commit": "4e6126a4876007127acaa14ed0d6fca2b5a56998"
+  "versionCode": 73,
+  "versionName": "0.1.73",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.73.apk",
+  "sha256": "e078bb7225926106e5e5302be7777be10173c6f568c5937bb785b20467eb755c",
+  "size": 3075914,
+  "notes": "- Aplikace: Schované knihy mění stav listu v hlavním vlákně\n- Aplikace: O knize – popis, kdo čte a úpravy správcem\n- Server: popis knihy – ze složky, kdo čte a popisy, které napíše Audiotron\n- Aplikace: stažené knihy\n- Server: poslech rodiny, týden a sdílení\n- Aplikace: přeskládané menu profilu podle návrhu nastavení\n- Návrh: popis knihy – list O knize a popisy, které server napíše sám\n- Návrh: nastavení – přeskládané menu profilu, změna jména, smazání účtu a skok zpět a vpřed\n- Obálky pohádek z Apple Music do pCloudu: CLAUDE.md, navrh/rodina.html",
+  "commit": "903e4fba310024e2eb2db11d925edd60945ec153"
 }
