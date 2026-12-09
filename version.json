@@ -1,9 +1,9 @@
 {
-  "versionCode": 73,
-  "versionName": "0.1.73",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.73.apk",
-  "sha256": "e078bb7225926106e5e5302be7777be10173c6f568c5937bb785b20467eb755c",
-  "size": 3075914,
-  "notes": "- Aplikace: Schované knihy mění stav listu v hlavním vlákně\n- Aplikace: O knize – popis, kdo čte a úpravy správcem\n- Server: popis knihy – ze složky, kdo čte a popisy, které napíše Audiotron\n- Aplikace: stažené knihy\n- Server: poslech rodiny, týden a sdílení\n- Aplikace: přeskládané menu profilu podle návrhu nastavení\n- Návrh: popis knihy – list O knize a popisy, které server napíše sám\n- Návrh: nastavení – přeskládané menu profilu, změna jména, smazání účtu a skok zpět a vpřed\n- Obálky pohádek z Apple Music do pCloudu: CLAUDE.md, navrh/rodina.html",
-  "commit": "903e4fba310024e2eb2db11d925edd60945ec153"
+  "versionCode": 80,
+  "versionName": "0.1.80",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.80.apk",
+  "sha256": "5ed57a96d31350f9c3891bb0f3536752e8cdf4aaa218e308c84af6e8369ce2fe",
+  "size": 3125066,
+  "notes": "- Dokumentace: smazání účtu v aplikaci\n- Aplikace: smazání účtu a zásady soukromí v menu profilu\n- Server: doporučení knih v rodině\n- Aplikace: záložka Rodina a Lidé a správa\n- Dokumentace: smazání účtu, právní stránky a co probrat s advokátem\n- Server a web: smazání účtu, zásady soukromí, podmínky a nahlášení obsahu\n- Dokumentace: Stažené ve zkušební verzi 0.1.73",
+  "commit": "ad9b4f20fded84c5d207ae7a42dd266217f387b0"
 }
