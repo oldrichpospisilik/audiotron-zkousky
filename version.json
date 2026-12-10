@@ -1,9 +1,9 @@
 {
-  "versionCode": 106,
-  "versionName": "0.1.106",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.106.apk",
-  "sha256": "0e88bc95a43b08b37ba64ef5253b9e723dbf3fbcce7277af6695e1780c8bd56a",
-  "size": 3763261,
-  "notes": "- Dokumentace a návrhy: menu knihy rozhodnuté a postavené\n- Web: poslech v prohlížeči s přihlášením e-mailem\n- Aplikace: jedno menu knihy pro knihovnu i přehrávač\n- Návrh: jedno menu knihy pro knihovnu i přehrávač\n- Dokumentace: ukázka přehrávače nasazená na audiotron.app\n- Návrh: poslech na webu pro notebook a iPhone\n- Dokumentace: přehrávač ve zkušební verzi 0.1.99",
-  "commit": "7f1839e6d64354f3ed144b597ac84d1b9a80c19d"
+  "versionCode": 143,
+  "versionName": "0.1.143",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.143.apk",
+  "sha256": "543818b3f950cd19dc72eb9a9ec94a2e54f9fd08733c072c8ecee01421a0dc7a",
+  "size": 3910845,
+  "notes": "- Vydání zkoušky: novinky i po víc než 20 verzích\n- První spuštění: uvítání, Pozvali mě do rodiny a pruhy nad Knihami\n- Etapy: stav osmi jazyků\n- Abecedy, hlas a série podle jazyka\n- Audiotron na Google Play – interní test: android/app/src/main/java/app/audiotron/AppRoot.kt, android/app/src/main/java/app/audiotron/demo/DemoFamily.kt, android/app/src/main/java/app/audiotron/library/AboutSheet.kt, android/app/src/main/java/app/audiotron/library/LibraryScreen.kt, android/app/src/main/java/app/audiotron/library/LibrarySheets.kt (+33)\n- Google Play: otisky klíčů a nasazení na audiotron.app\n- App Links otevřou i verzi z Google Play\n- Popisy knih v jazyce rodiny a lidová pohádka jako příznak\n- Aplikace: správce změní jazyk rodiny v Lidé a správa\n- Aplikace: snímky obrazovek v osmi jazycích a delší texty se vejdou\n- Návrh prvního spuštění: uvítání, cesty pozvaného, vracejícího se, zakladatele a ukázky\n- Google Play: Android Auto se po nahrání zapnulo samo\n- Google Play: stav v Play Console a odkaz pro testery\n- Web: zásady ochrany soukromí a podmínky užití v sedmi dalších jazycích\n- Web: poslech v prohlížeči v jazyce účtu nebo prohlížeče\n- Web: úvodní stránka a živá ukázka v jazyce návštěvníka\n- Web: přihlášení, pozvánka, smazání účtu, hlášení a pCloud v jazyce návštěvníka\n- Web: jazyk stránek, adresy s předponou a přepínač v patičce\n- Server: e-maily v jazyce člověka\n- Etapy: Google Play, interní testování a první AAB 0.1.123",
+  "commit": "41a8cea07fadee379f44fb76693b7dd406039283"
 }
