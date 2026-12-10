@@ -1,9 +1,9 @@
 {
-  "versionCode": 89,
-  "versionName": "0.1.89",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.89.apk",
-  "sha256": "349e9bec21f6214805fe4a09fc1c567c242e2aa8b4b3d9fbec4fb1d573e75f6b",
-  "size": 3726409,
-  "notes": "- Návrh: záložka Rodina kolem poslechu a doporučení\n- Dokumentace: Rodina, doporučení a pozvánky\n- Aplikace: pozvánky – Pozvat, QR kód, přijetí, Mám pozvánku a změna jména\n- Dokumentace: zkušební verze 0.1.83\n- Web: stránka pozvánky /p/<kód>\n- Server: pozvánky do rodiny a změna jména",
-  "commit": "d5045c95297e6a426c2ffb110136dd9639c30dd8"
+  "versionCode": 99,
+  "versionName": "0.1.99",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.99.apk",
+  "sha256": "8a02cd96089ecd1a4d6ffb89e0bef8eab7efdb288359c4a25b6bc0452fe4aa9c",
+  "size": 3763269,
+  "notes": "- Dokumentace a návrh: přehrávač rozhodnutý a postavený\n- Web: ukázka přehrávače podle nové obrazovky\n- Aplikace: přehrávač – tři dlaždice, menu knihy u teček a stav stažení nahoře\n- Návrh: přehrávač – tři dlaždice dole a menu knihy u teček\n- Aplikace: Android Auto – knihovna v autě, hlas, obálky\n- Dokumentace: zkušební rodina z produkce smazaná\n- Dokumentace: popisy knih napsané na audiotron.app\n- Server: popisy knih po zkoušce na 20 knihách\n- Dokumentace: zkušební APK ke stažení i na audiotron.app\n- Dokumentace: pozvánky nasazené, zkušební verze 0.1.89",
+  "commit": "94c3867f2090ecbbee3efeef394d7d29b569901d"
 }
