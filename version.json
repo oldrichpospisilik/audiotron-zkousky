@@ -1,9 +1,9 @@
 {
-  "versionCode": 99,
-  "versionName": "0.1.99",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.99.apk",
-  "sha256": "8a02cd96089ecd1a4d6ffb89e0bef8eab7efdb288359c4a25b6bc0452fe4aa9c",
-  "size": 3763269,
-  "notes": "- Dokumentace a návrh: přehrávač rozhodnutý a postavený\n- Web: ukázka přehrávače podle nové obrazovky\n- Aplikace: přehrávač – tři dlaždice, menu knihy u teček a stav stažení nahoře\n- Návrh: přehrávač – tři dlaždice dole a menu knihy u teček\n- Aplikace: Android Auto – knihovna v autě, hlas, obálky\n- Dokumentace: zkušební rodina z produkce smazaná\n- Dokumentace: popisy knih napsané na audiotron.app\n- Server: popisy knih po zkoušce na 20 knihách\n- Dokumentace: zkušební APK ke stažení i na audiotron.app\n- Dokumentace: pozvánky nasazené, zkušební verze 0.1.89",
-  "commit": "94c3867f2090ecbbee3efeef394d7d29b569901d"
+  "versionCode": 106,
+  "versionName": "0.1.106",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.106.apk",
+  "sha256": "0e88bc95a43b08b37ba64ef5253b9e723dbf3fbcce7277af6695e1780c8bd56a",
+  "size": 3763261,
+  "notes": "- Dokumentace a návrhy: menu knihy rozhodnuté a postavené\n- Web: poslech v prohlížeči s přihlášením e-mailem\n- Aplikace: jedno menu knihy pro knihovnu i přehrávač\n- Návrh: jedno menu knihy pro knihovnu i přehrávač\n- Dokumentace: ukázka přehrávače nasazená na audiotron.app\n- Návrh: poslech na webu pro notebook a iPhone\n- Dokumentace: přehrávač ve zkušební verzi 0.1.99",
+  "commit": "7f1839e6d64354f3ed144b597ac84d1b9a80c19d"
 }
