@@ -1,9 +1,9 @@
 {
-  "versionCode": 158,
-  "versionName": "0.1.158",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.158.apk",
-  "sha256": "cd45cd5c7bd5d61eb23b5af58edb3de2fb673ae370e24e4a9f3d8bcf0f166d25",
-  "size": 3927229,
-  "notes": "- Provoz: první příchod na audiotron.app, plný disk h4\n- Audiotron na Google Play – interní test: android/app/src/main/java/app/audiotron/AppRoot.kt, android/app/src/main/java/app/audiotron/AudiotronApp.kt, android/app/src/test/java/app/audiotron/LanguageScreensTest.kt, android/app/src/test/java/app/audiotron/ScreensTest.kt, android/app/src/test/java/app/audiotron/account/FakeServer.kt (+4)\n- Texty: německy Ende des Teils, maďarsky Könyvmenü\n- Web: první příchod — Začít, kód pozvánky, založení rodiny a pozvánky\n- Specifikace a etapy: doporučit knihu i mimo rodinu\n- Aplikace: Někdo nový, pozvánka s knihou, karta Pro vás\n- Web: doporučit i mimo rodinu, karta Pro vás, stránka pozvánky s knihou\n- Pokyny: styly a skripty v šablonách přes asset()\n- Web: styly a skripty s otiskem verze v adrese\n- Server: pozvánka s doporučenou knihou (Někdo nový)\n- Návrh: doporučit knihu i mimo rodinu\n- Návrh prvního příchodu na webu: Začít, rozcestí, kód pozvánky a průvodce založením rodiny\n- Web: tlačítko přehrávání v liště zase s ikonou\n- Etapy: první spuštění nasazené na audiotron.app\n- Etapy: zkušební verze 0.1.143 s prvním spuštěním",
-  "commit": "ee337654f36f8955dadf23a5d4bc6faec1f2d58b"
+  "versionCode": 167,
+  "versionName": "0.1.167",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.167.apk",
+  "sha256": "2f4885eea8e097b644425f250b59ff7ce3cbb8e8303cab545ebae87e5c9d0a0b",
+  "size": 3944148,
+  "notes": "- Vzhled a ovládání: čitelné barvy ve dne, kniha u konce je dohraná, předěly poličky, pruh celé knihy\n- Etapy: AAB 0.1.163 nahrané do interního testu\n- Před odpovědí Kolego\n- Etapy: verze z Google Play nabízí aktualizaci sama, AAB 0.1.163\n- Zkouška Google Disku zpět mimo git\n- Grafický bug přehrávače a doporučení knih: android/README.md, android/app/build.gradle.kts, android/app/src/main/java/app/audiotron/AudiotronApp.kt, android/app/src/main/java/app/audiotron/MainActivity.kt, android/app/src/main/java/app/audiotron/update/AppUpdater.kt (+17)\n- Web: nadpis se nezlomí za „e-“\n- Etapy: AAB 0.1.158 pro interní test\n- Etapy: zkušební verze 0.1.158 s doporučením mimo rodinu",
+  "commit": "2b1f1f26e8c94e710370bf8912e5fe18bbbfdd79"
 }
