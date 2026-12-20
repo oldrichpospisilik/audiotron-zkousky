@@ -1,9 +1,9 @@
 {
-  "versionCode": 177,
-  "versionName": "0.1.177",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.177.apk",
-  "sha256": "5cc5c00c2245811e246a347179adedeb8ff9b735944376d6ca170a4d2e8ac469",
+  "versionCode": 182,
+  "versionName": "0.1.182",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.182.apk",
+  "sha256": "7077355cbf6bbda7b6fdc6918f3e8576c9cb3852053318d42e0f22ec4e229b38",
   "size": 3944172,
-  "notes": "- Zkušební verze: poznámky jen ze změn aplikace\n- Názvy částí: z jmen souborů a oprava přes Claude",
-  "commit": "03496491b3a15d9ce9bdb18b44482c994eb84e62"
+  "notes": "- Hodnocení z Databáze knih: procento na poličce, filtr, řazení a O knize",
+  "commit": "fca236bd9e6b46bce7ad94097f9e690cdb8cf860"
 }
