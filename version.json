@@ -1,9 +1,9 @@
 {
-  "versionCode": 167,
-  "versionName": "0.1.167",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.167.apk",
-  "sha256": "2f4885eea8e097b644425f250b59ff7ce3cbb8e8303cab545ebae87e5c9d0a0b",
-  "size": 3944148,
-  "notes": "- Vzhled a ovládání: čitelné barvy ve dne, kniha u konce je dohraná, předěly poličky, pruh celé knihy\n- Etapy: AAB 0.1.163 nahrané do interního testu\n- Před odpovědí Kolego\n- Etapy: verze z Google Play nabízí aktualizaci sama, AAB 0.1.163\n- Zkouška Google Disku zpět mimo git\n- Grafický bug přehrávače a doporučení knih: android/README.md, android/app/build.gradle.kts, android/app/src/main/java/app/audiotron/AudiotronApp.kt, android/app/src/main/java/app/audiotron/MainActivity.kt, android/app/src/main/java/app/audiotron/update/AppUpdater.kt (+17)\n- Web: nadpis se nezlomí za „e-“\n- Etapy: AAB 0.1.158 pro interní test\n- Etapy: zkušební verze 0.1.158 s doporučením mimo rodinu",
-  "commit": "2b1f1f26e8c94e710370bf8912e5fe18bbbfdd79"
+  "versionCode": 177,
+  "versionName": "0.1.177",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.177.apk",
+  "sha256": "5cc5c00c2245811e246a347179adedeb8ff9b735944376d6ca170a4d2e8ac469",
+  "size": 3944172,
+  "notes": "- Zkušební verze: poznámky jen ze změn aplikace\n- Názvy částí: z jmen souborů a oprava přes Claude",
+  "commit": "03496491b3a15d9ce9bdb18b44482c994eb84e62"
 }
