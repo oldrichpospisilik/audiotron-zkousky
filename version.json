@@ -1,9 +1,9 @@
 {
-  "versionCode": 208,
-  "versionName": "0.1.208",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.208.apk",
-  "sha256": "5a6ac6f78f2b1d7bba8d708a64dfc38cbaaa4620ac8447f1acae6f4795f612ae",
-  "size": 4009708,
-  "notes": "- Poradce v aplikaci: Poradit v hledání, odpověď a Najít podobné\n- Poradce na serveru: doporuč mi něco a Najít podobné\n- Procházení a doporučování audioknih: android/ui/src/test/kotlin/app/audiotron/ui/theme/TokensTest.kt, navrh/tokeny.css, server/app/web.py, server/app/zacatek.py, server/tests/test_web_start.py (+8)\n- Web: volba jazyka v menu účtu na /poslech",
-  "commit": "a76955a1e2628a920557eab7db92e0d3806d2286"
+  "versionCode": 218,
+  "versionName": "0.1.218",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.218.apk",
+  "sha256": "ef0694f7275a3ad87bfb020bab1af021718ec53a4aa29a71a78219202f15cef3",
+  "size": 4026092,
+  "notes": "- Kniha na zkoušku v aplikaci: skutečný poslech a played_sec\n- Procházení a doporučování audioknih: android/app/src/main/java/app/audiotron/AppRoot.kt, android/app/src/main/java/app/audiotron/demo/DemoStore.kt, android/app/src/main/java/app/audiotron/library/AboutSheet.kt, android/app/src/main/java/app/audiotron/library/AdviceScreen.kt, android/app/src/main/java/app/audiotron/library/BookMenu.kt (+23)\n- Kniha na zkoušku: server počítá skutečný poslech\n- Poradce na webu: výraznější karta Poradit a úhlednější odpověď",
+  "commit": "312883ab2b6f1f275b5e85760375a47200a0ee03"
 }
