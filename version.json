@@ -1,9 +1,9 @@
 {
-  "versionCode": 196,
-  "versionName": "0.1.196",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.196.apk",
-  "sha256": "cd72bc3639d62f7c01e94d039a6fd59fd6aa1375e2a52ebc21351ea14a8e5d7d",
-  "size": 3993324,
-  "notes": "- Aplikace: Knihy od 40 knih jako regály s odděleními a autory\n- Synchronizace audioknih z pCloudu: android/app/src/main/java/app/audiotron/library/Books.kt, android/app/src/main/java/app/audiotron/library/RackScreens.kt, android/app/src/main/java/app/audiotron/library/SearchScreen.kt, android/core/src/main/kotlin/app/audiotron/core/library/Racks.kt, android/core/src/main/kotlin/app/audiotron/core/library/Shelf.kt (+9)\n- Dohraná kniha: vedle Poslechnout znovu jde rovnou doporučit",
-  "commit": "f451bb25543d6dacd19959dd6ed47bbbd6c96890"
+  "versionCode": 208,
+  "versionName": "0.1.208",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.208.apk",
+  "sha256": "5a6ac6f78f2b1d7bba8d708a64dfc38cbaaa4620ac8447f1acae6f4795f612ae",
+  "size": 4009708,
+  "notes": "- Poradce v aplikaci: Poradit v hledání, odpověď a Najít podobné\n- Poradce na serveru: doporuč mi něco a Najít podobné\n- Procházení a doporučování audioknih: android/ui/src/test/kotlin/app/audiotron/ui/theme/TokensTest.kt, navrh/tokeny.css, server/app/web.py, server/app/zacatek.py, server/tests/test_web_start.py (+8)\n- Web: volba jazyka v menu účtu na /poslech",
+  "commit": "a76955a1e2628a920557eab7db92e0d3806d2286"
 }
