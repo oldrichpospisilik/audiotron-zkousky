@@ -1,9 +1,9 @@
 {
-  "versionCode": 218,
-  "versionName": "0.1.218",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.218.apk",
-  "sha256": "ef0694f7275a3ad87bfb020bab1af021718ec53a4aa29a71a78219202f15cef3",
-  "size": 4026092,
-  "notes": "- Kniha na zkoušku v aplikaci: skutečný poslech a played_sec\n- Procházení a doporučování audioknih: android/app/src/main/java/app/audiotron/AppRoot.kt, android/app/src/main/java/app/audiotron/demo/DemoStore.kt, android/app/src/main/java/app/audiotron/library/AboutSheet.kt, android/app/src/main/java/app/audiotron/library/AdviceScreen.kt, android/app/src/main/java/app/audiotron/library/BookMenu.kt (+23)\n- Kniha na zkoušku: server počítá skutečný poslech\n- Poradce na webu: výraznější karta Poradit a úhlednější odpověď",
-  "commit": "312883ab2b6f1f275b5e85760375a47200a0ee03"
+  "versionCode": 224,
+  "versionName": "0.1.224",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.224.apk",
+  "sha256": "8318a4b7e293058e0605bfac5f8f660a5673f3d2efc0bde09ab6ccdf04d535dd",
+  "size": 4042496,
+  "notes": "- Přehrávač: návrat na dřívější místo, ráno po časovači a zatřesení\n- Knihovna: kniha na úvodu jednou, pestré Nově přidané, hledání podle toho, kdo čte",
+  "commit": "13c6ef2d74a004e7325df18fdec4547bfb1d8db2"
 }
