@@ -1,9 +1,9 @@
 {
-  "versionCode": 182,
-  "versionName": "0.1.182",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.182.apk",
-  "sha256": "7077355cbf6bbda7b6fdc6918f3e8576c9cb3852053318d42e0f22ec4e229b38",
-  "size": 3944172,
-  "notes": "- Hodnocení z Databáze knih: procento na poličce, filtr, řazení a O knize",
-  "commit": "fca236bd9e6b46bce7ad94097f9e690cdb8cf860"
+  "versionCode": 190,
+  "versionName": "0.1.190",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.190.apk",
+  "sha256": "edf413f27d7c973b2dd86d793c2610e7018f4f5af948146d6157f1eada6e629c",
+  "size": 3960556,
+  "notes": "- Sloučení: ťuknutí na obálku v přehrávači ukáže popis knihy\n- Oddělení knihovny: Naučné s podžánry, zařazení Claudem a ručně správcem\n- Přehrávač: ťuknutí na obálku ukáže popis knihy, další zase obálku",
+  "commit": "ed66fddbb76ceeffe1255ad24302d8483f3a0bbf"
 }
