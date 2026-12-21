@@ -1,9 +1,9 @@
 {
-  "versionCode": 190,
-  "versionName": "0.1.190",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.190.apk",
-  "sha256": "edf413f27d7c973b2dd86d793c2610e7018f4f5af948146d6157f1eada6e629c",
-  "size": 3960556,
-  "notes": "- Sloučení: ťuknutí na obálku v přehrávači ukáže popis knihy\n- Oddělení knihovny: Naučné s podžánry, zařazení Claudem a ručně správcem\n- Přehrávač: ťuknutí na obálku ukáže popis knihy, další zase obálku",
-  "commit": "ed66fddbb76ceeffe1255ad24302d8483f3a0bbf"
+  "versionCode": 196,
+  "versionName": "0.1.196",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.196.apk",
+  "sha256": "cd72bc3639d62f7c01e94d039a6fd59fd6aa1375e2a52ebc21351ea14a8e5d7d",
+  "size": 3993324,
+  "notes": "- Aplikace: Knihy od 40 knih jako regály s odděleními a autory\n- Synchronizace audioknih z pCloudu: android/app/src/main/java/app/audiotron/library/Books.kt, android/app/src/main/java/app/audiotron/library/RackScreens.kt, android/app/src/main/java/app/audiotron/library/SearchScreen.kt, android/core/src/main/kotlin/app/audiotron/core/library/Racks.kt, android/core/src/main/kotlin/app/audiotron/core/library/Shelf.kt (+9)\n- Dohraná kniha: vedle Poslechnout znovu jde rovnou doporučit",
+  "commit": "f451bb25543d6dacd19959dd6ed47bbbd6c96890"
 }
