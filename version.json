@@ -1,9 +1,9 @@
 {
-  "versionCode": 224,
-  "versionName": "0.1.224",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.224.apk",
-  "sha256": "8318a4b7e293058e0605bfac5f8f660a5673f3d2efc0bde09ab6ccdf04d535dd",
-  "size": 4042496,
-  "notes": "- Přehrávač: návrat na dřívější místo, ráno po časovači a zatřesení\n- Knihovna: kniha na úvodu jednou, pestré Nově přidané, hledání podle toho, kdo čte",
-  "commit": "13c6ef2d74a004e7325df18fdec4547bfb1d8db2"
+  "versionCode": 233,
+  "versionName": "0.1.233",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.233.apk",
+  "sha256": "8898bae17ffa7a6920a588feb5c4fcd893cc6b8023d0ae7ce9397e069f6e0695",
+  "size": 4042500,
+  "notes": "- Test označení z přehrávače: místo knihy porovnává s uloženým, ne s pevnou vteřinou\n- Menu knihy: označit a spravovat knihu i u tří teček v přehrávači",
+  "commit": "aebd9eba2217f1245512ce29778686339be43426"
 }
