@@ -1,9 +1,9 @@
 {
-  "versionCode": 265,
-  "versionName": "0.1.265",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.265.apk",
-  "sha256": "71bd2f63b754846886e6da6d7f1e46fab2dd2f0bb727cd5f955f131ff4cbd23e",
-  "size": 4108672,
-  "notes": "- Karta Pokračovat: hlavní je rozposlouchaná povídka, sbírka jen v řádku s tenkými čárkami pod ní\n- Testy: starší místo nepřepíše novější ani na náhradním serveru, označení bez signálu nezávisí na rychlosti\n- Poslech v reproduktorech: vlastní adresa v profilu, na které hraje rozposlouchaná kniha jako stanice rádia",
-  "commit": "b410cbac7e238ed3b8e1a09070f4829c7e35652d"
+  "versionCode": 270,
+  "versionName": "0.1.270",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.270.apk",
+  "sha256": "af79a1a43a058a19da077026a3e1481a17af188841dc9640df4da65e51b45ec7",
+  "size": 4157824,
+  "notes": "- Kde hrát v aplikaci: kniha na počítači se ukáže a řídí z telefonu, jde sem vzít i odsud poslat\n- Kde hrát na serveru a na webu: kniha hraje na jednom místě a řídí se z kteréhokoli otevřeného prohlížeče",
+  "commit": "582c9f6daf1417d60ac0ed7126842335fdba752a"
 }
