@@ -1,9 +1,9 @@
 {
-  "versionCode": 249,
-  "versionName": "0.1.249",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.249.apk",
-  "sha256": "a88442ac3259796ee1d96365544884e059fbd36bd83ac2fc788f985d1c7c3cce",
+  "versionCode": 265,
+  "versionName": "0.1.265",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.265.apk",
+  "sha256": "71bd2f63b754846886e6da6d7f1e46fab2dd2f0bb727cd5f955f131ff4cbd23e",
   "size": 4108672,
-  "notes": "- Přednášky v aplikaci: záložka, kurzy s lekcemi, přehrávač, vlastní rychlost, hledání a auto\n- Přednášky na serveru a na webu: záložka vedle Pohádek, kurzy s lekcemi a v každé vlastní místo a fajfka",
-  "commit": "79c2bf8ad0049d049c4eb111a2ef84a06ab2c5a7"
+  "notes": "- Karta Pokračovat: hlavní je rozposlouchaná povídka, sbírka jen v řádku s tenkými čárkami pod ní\n- Testy: starší místo nepřepíše novější ani na náhradním serveru, označení bez signálu nezávisí na rychlosti\n- Poslech v reproduktorech: vlastní adresa v profilu, na které hraje rozposlouchaná kniha jako stanice rádia",
+  "commit": "b410cbac7e238ed3b8e1a09070f4829c7e35652d"
 }
