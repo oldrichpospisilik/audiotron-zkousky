@@ -1,9 +1,9 @@
 {
-  "versionCode": 270,
-  "versionName": "0.1.270",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.270.apk",
-  "sha256": "af79a1a43a058a19da077026a3e1481a17af188841dc9640df4da65e51b45ec7",
+  "versionCode": 272,
+  "versionName": "0.1.272",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/audiotron-zkousky/main/apk/audiotron-0.1.272.apk",
+  "sha256": "7476f7df16b2dc3b8c1516ef125e28e323b41f290363271fd64ca33862505bd8",
   "size": 4157824,
-  "notes": "- Kde hrát v aplikaci: kniha na počítači se ukáže a řídí z telefonu, jde sem vzít i odsud poslat\n- Kde hrát na serveru a na webu: kniha hraje na jednom místě a řídí se z kteréhokoli otevřeného prohlížeče",
-  "commit": "582c9f6daf1417d60ac0ed7126842335fdba752a"
+  "notes": "- Pohádky a Přednášky na telefonu: ťuknutí jen otevře sekci, vybírá se podržením nebo tažením",
+  "commit": "6d647c1d935057e734b0a63d36f8f15e133716d6"
 }
